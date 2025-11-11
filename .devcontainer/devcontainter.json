@@ -1,0 +1,14 @@
+{
+    "name": "super-dev-container",
+    "build": {
+        "dockerfile": "Dockerfile",
+        "context": ".."
+    },
+    "settings": {
+        "terminal.integrated.shell.linux": "/bin/bash",
+        "ghcr.io/devcontainers/features/python:1": {
+            "installtools": true,
+            "version": "3.12"
+        }
+    }
+}
